@@ -1,4 +1,7 @@
 Voici la liste des circuits logiques testés avec ICT.
+* Définition indique si la définition du circuit existe.
+* Positif indique si le circuit a été testé avec succès.
+* Négatif indique si le circuit a été testé défectueux.
 
 | Référence | Définition | Positif | Négatif | Commentaire |
 | -- |:--:|:--:|:--:| -- |
