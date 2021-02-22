@@ -1,1 +1,1 @@
-[Accueil](https://github.com/snowplow/snowplow/wiki/Accueil)
+[Accueil](https://github.com/snowplow/snowplow/wiki/Home) | Circuits logiques | Mémoires 
