@@ -1,3 +1,3 @@
-Bienvenue sur le Wiki ICT.
+Bienvenue sur le Wiki ICT !
 
 Welcome to the ICT wiki!
