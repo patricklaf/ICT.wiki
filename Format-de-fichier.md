@@ -24,6 +24,7 @@ Les lignes sont constituées des caractères suivants :
 * **L** indique qu'un niveau bas doit être lu en sortie du circuit.
 * **H** indique qu'un niveau haut doit être lu en sortie du circuit.
 * **C** indique que la broche est une horloge.
+* **X** indique que la broche est ignorée.
 
 ### Principe
 Lors de l'exécution de l'identification ou du test d'un circuit logique, chaque ligne du scénario est traitée séquentiellement.
